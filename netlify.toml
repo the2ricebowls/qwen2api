@@ -1,0 +1,15 @@
+[build]
+  command = "npm install"
+
+# Edge Functions 配置 - 支持流式输出
+[[edge_functions]]
+  path = "/v1/models"
+  function = "api"
+
+[[edge_functions]]
+  path = "/v1/chat/completions"
+  function = "api"
+
+[[edge_functions]]
+  path = "/*"
+  function = "api"
